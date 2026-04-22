@@ -1,7 +1,7 @@
 <?php
 include 'db.php';
 $error = "";
-
+// iwytoyowtyo9t
 if(!isset($_GET['id'])){ header("Location: index.php"); exit(); }
 $id = $_GET['id'];
 $result = $conn->query("SELECT * FROM employees WHERE id=$id");
